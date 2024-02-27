@@ -1,19 +1,17 @@
 # DatingApp
 
-## The project will be using the following technologies
+## The project uses using the following technologies
 - .NET (5.0)
 - Angular 12
 - Entity Framework Core
 - Sqlite (As development database)
 
-## The programming languages that will be used
+## The programming languages used are
 - HTML
 - Bootstrap
 - CSS
 - TypeScript
 - C#
-
-## The coding of both API and FrontEnd will be done using VSCode
 
 ## .NET CLI
 Basic commands
