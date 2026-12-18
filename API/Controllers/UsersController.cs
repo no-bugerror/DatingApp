@@ -40,7 +40,7 @@ public class UsersController : BaseApiController
 
     }
 
-    // api/Users/adithya
+   
     // naming this route so that we can return CreatedAtRoute in photo post method
     [HttpGet("{username}", Name = "GetUser")]
     // returns a single user
